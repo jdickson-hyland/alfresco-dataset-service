@@ -1,0 +1,57 @@
+{
+  "schema": "clients_schema.json",
+  "records": [
+    {
+      "clientId": 1001,
+      "title": "Ms",
+      "forename": "Ada",
+      "surname": "Lovelace",
+      "dateOfBirth": "1985-12-10",
+      "gender": "Female",
+      "email": "ada.lovelace@example.com",
+      "phone": "+44 7700 900123",
+      "address": {
+        "line1": "12 Analytical Way",
+        "line2": "",
+        "city": "Hull",
+        "county": "East Yorkshire",
+        "postcode": "HU1 2AB",
+        "country": "United Kingdom"
+      },
+      "drivingLicence": {
+        "number": "LOVEL812104AD9AB",
+        "type": "Full",
+        "yearsHeld": 18,
+        "pointsOnLicence": 0
+      },
+      "occupation": "Software Engineer",
+      "active": true
+    },
+    {
+      "clientId": 1002,
+      "title": "Dr",
+      "forename": "Grace",
+      "surname": "Hopper",
+      "dateOfBirth": "1978-06-09",
+      "gender": "Female",
+      "email": "grace.hopper@example.com",
+      "phone": "+44 7700 900456",
+      "address": {
+        "line1": "47 Compiler Street",
+        "line2": "Flat 3",
+        "city": "London",
+        "county": "Greater London",
+        "postcode": "EC1A 1BB",
+        "country": "United Kingdom"
+      },
+      "drivingLicence": {
+        "number": "HOPPE806091GR5CD",
+        "type": "Full",
+        "yearsHeld": 25,
+        "pointsOnLicence": 3
+      },
+      "occupation": "Research Scientist",
+      "active": true
+    }
+  ]
+}

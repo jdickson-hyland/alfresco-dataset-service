@@ -85,6 +85,43 @@ curl -u admin:admin \
 
 ![Example Query](./Images/alfresco-dataset-rest-example.png)
 
+## Sample datasets
+
+The [`sample-datasets/`](./sample-datasets) folder contains a worked example modelling
+**vehicle insurance** (car, motorbike, van, …) as two related datasets, demonstrating a
+one-to-many relationship (**multiple policies per person**):
+
+| File | Kind | Purpose |
+| ---- | ---- | ------- |
+| [`clients_schema.json`](./sample-datasets/clients_schema.json) | Schema | Policyholder / client records, keyed by `clientId` (name, DOB, contact, nested `address` and `drivingLicence`) |
+| [`policies_schema.json`](./sample-datasets/policies_schema.json) | Schema | One vehicle insurance policy per record, keyed by `policyNumber` (`vehicleType`, cover, nested `premium`/`vehicle`/`usage`, `additionalDrivers[]`, `claims[]`) |
+| [`clients.json`](./sample-datasets/clients.json) | Instance | Example client records |
+| [`policies.json`](./sample-datasets/policies.json) | Instance | Example policy records |
+
+The relationship is a **foreign-key reference** (each dataset is an independent mock table):
+`policies.clientId` → `clients.clientId` (the owner), and each `additionalDrivers[].clientId`
+→ `clients.clientId` (named drivers). Multiple policies per person falls out naturally —
+several policy records simply share the same `clientId`. In the sample data, client `1001`
+holds a car *and* a motorbike policy, and client `1002` holds a van *and* a (lapsed) car policy.
+
+Load them with the included [`import.sh`](./sample-datasets/import.sh) script — it **creates
+the schemas first**, then the instances (instance creation validates that the referenced
+schema exists), and is safe to re-run (existing documents are updated rather than duplicated):
+
+```bash
+cd sample-datasets && ./import.sh
+
+# Override the target / credentials if needed (use DSS_USER/DSS_PASS, not USER/PASS):
+BASE=http://host:8080/alfresco/s/alfresco/datasets DSS_USER=admin DSS_PASS=admin ./import.sh
+```
+
+Then query across the relationship — e.g. all of client `1001`'s policies:
+
+```bash
+curl -u admin:admin \
+  'http://localhost:8080/alfresco/s/alfresco/datasets/policies/records?clientId=1001'
+```
+
 ## Admin UI
 
 To create a new schema, open the Dataset Manager in the Admin Tools of Share

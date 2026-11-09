@@ -1,0 +1,164 @@
+{
+  "schema": "policies_schema.json",
+  "records": [
+    {
+      "policyNumber": "CAR-2026-0001",
+      "clientId": 1001,
+      "status": "Active",
+      "vehicleType": "Car",
+      "coverType": "Comprehensive",
+      "startDate": "2026-01-15",
+      "endDate": "2027-01-14",
+      "renewalDate": "2027-01-15",
+      "premium": {
+        "amount": 642.5,
+        "currency": "GBP",
+        "paymentFrequency": "Annual",
+        "excess": 250
+      },
+      "noClaimsBonusYears": 9,
+      "vehicle": {
+        "registration": "AB12 CDE",
+        "make": "Volkswagen",
+        "model": "Golf",
+        "year": 2021,
+        "engineSizeCc": 1498,
+        "fuelType": "Petrol",
+        "transmission": "Manual",
+        "colour": "Grey",
+        "estimatedValue": 18500,
+        "vin": "WVWZZZ1KZAW000001"
+      },
+      "usage": {
+        "class": "Social, Domestic & Commuting",
+        "annualMileage": 8000,
+        "overnightLocation": "Driveway"
+      },
+      "additionalDrivers": [],
+      "claims": []
+    },
+    {
+      "policyNumber": "BIKE-2026-0002",
+      "clientId": 1001,
+      "status": "Active",
+      "vehicleType": "Motorbike",
+      "coverType": "Third Party, Fire & Theft",
+      "startDate": "2026-03-01",
+      "endDate": "2027-02-28",
+      "renewalDate": "2027-03-01",
+      "premium": {
+        "amount": 310.0,
+        "currency": "GBP",
+        "paymentFrequency": "Monthly",
+        "excess": 150
+      },
+      "noClaimsBonusYears": 4,
+      "vehicle": {
+        "registration": "MB64 KLM",
+        "make": "Triumph",
+        "model": "Street Triple",
+        "year": 2022,
+        "engineSizeCc": 765,
+        "fuelType": "Petrol",
+        "transmission": "Manual",
+        "colour": "Black",
+        "estimatedValue": 9200,
+        "vin": "SMTA450EXNT000002"
+      },
+      "usage": {
+        "class": "Social, Domestic & Pleasure",
+        "annualMileage": 3000,
+        "overnightLocation": "Garage"
+      },
+      "additionalDrivers": [],
+      "claims": []
+    },
+    {
+      "policyNumber": "VAN-2026-0003",
+      "clientId": 1002,
+      "status": "Active",
+      "vehicleType": "Van",
+      "coverType": "Comprehensive",
+      "startDate": "2026-05-20",
+      "endDate": "2027-05-19",
+      "renewalDate": "2027-05-20",
+      "premium": {
+        "amount": 980.75,
+        "currency": "GBP",
+        "paymentFrequency": "Annual",
+        "excess": 500
+      },
+      "noClaimsBonusYears": 6,
+      "vehicle": {
+        "registration": "VN18 PQR",
+        "make": "Ford",
+        "model": "Transit Custom",
+        "year": 2019,
+        "engineSizeCc": 1995,
+        "fuelType": "Diesel",
+        "transmission": "Manual",
+        "colour": "White",
+        "estimatedValue": 14000,
+        "vin": "WF0YXXTTGYKR00003"
+      },
+      "usage": {
+        "class": "Commercial",
+        "annualMileage": 22000,
+        "overnightLocation": "Street"
+      },
+      "additionalDrivers": [
+        {
+          "clientId": 1001,
+          "relationship": "Colleague",
+          "isMainDriver": false
+        }
+      ],
+      "claims": [
+        {
+          "claimDate": "2026-09-12",
+          "type": "Accidental Damage",
+          "description": "Wing mirror damaged while parked",
+          "amountPaid": 220.0,
+          "atFault": false,
+          "settled": true
+        }
+      ]
+    },
+    {
+      "policyNumber": "CAR-2026-0004",
+      "clientId": 1002,
+      "status": "Lapsed",
+      "vehicleType": "Car",
+      "coverType": "Comprehensive",
+      "startDate": "2025-05-20",
+      "endDate": "2026-05-19",
+      "renewalDate": "2026-05-20",
+      "premium": {
+        "amount": 715.0,
+        "currency": "GBP",
+        "paymentFrequency": "Annual",
+        "excess": 350
+      },
+      "noClaimsBonusYears": 5,
+      "vehicle": {
+        "registration": "GH70 XYZ",
+        "make": "Tesla",
+        "model": "Model 3",
+        "year": 2020,
+        "engineSizeCc": 0,
+        "fuelType": "Electric",
+        "transmission": "Automatic",
+        "colour": "Blue",
+        "estimatedValue": 26000,
+        "vin": "5YJ3E1EA7LF000004"
+      },
+      "usage": {
+        "class": "Social, Domestic & Commuting",
+        "annualMileage": 12000,
+        "overnightLocation": "Driveway"
+      },
+      "additionalDrivers": [],
+      "claims": []
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "policyNumber": "",
+  "clientId": 0,
+  "status": "",
+  "vehicleType": "",
+  "coverType": "",
+  "startDate": "",
+  "endDate": "",
+  "renewalDate": "",
+  "premium": {
+    "amount": 0,
+    "currency": "",
+    "paymentFrequency": "",
+    "excess": 0
+  },
+  "noClaimsBonusYears": 0,
+  "vehicle": {
+    "registration": "",
+    "make": "",
+    "model": "",
+    "year": 0,
+    "engineSizeCc": 0,
+    "fuelType": "",
+    "transmission": "",
+    "colour": "",
+    "estimatedValue": 0,
+    "vin": ""
+  },
+  "usage": {
+    "class": "",
+    "annualMileage": 0,
+    "overnightLocation": ""
+  },
+  "additionalDrivers": [
+    {
+      "clientId": 0,
+      "relationship": "",
+      "isMainDriver": false
+    }
+  ],
+  "claims": [
+    {
+      "claimDate": "",
+      "type": "",
+      "description": "",
+      "amountPaid": 0,
+      "atFault": false,
+      "settled": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "clientId": 0,
+  "title": "",
+  "forename": "",
+  "surname": "",
+  "dateOfBirth": "",
+  "gender": "",
+  "email": "",
+  "phone": "",
+  "address": {
+    "line1": "",
+    "line2": "",
+    "city": "",
+    "county": "",
+    "postcode": "",
+    "country": ""
+  },
+  "drivingLicence": {
+    "number": "",
+    "type": "",
+    "yearsHeld": 0,
+    "pointsOnLicence": 0
+  },
+  "occupation": "",
+  "active": true
+}
